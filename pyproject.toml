@@ -1,0 +1,19 @@
+[project]
+name = "ai-mood-chatbot"
+version = "0.1.0"
+description = "An AI-powered chatbot that responds with different personalities using Streamlit, LangChain and Groq."
+readme = "README.md"
+authors = [
+    { name = "sunny", email = "vishwakarmasunnny981@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-core>=1.9.6",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
